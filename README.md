@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="image/log.png" alt="SocatMinerSystem" width="2800">
+<img src="image/socatminer-log.webp" alt="SocatMinerSystem" width="2800">
 
 # SocatMiner
 
