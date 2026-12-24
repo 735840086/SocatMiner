@@ -349,15 +349,17 @@
 
 ### 🌍 Linux 一键部署
 
-> 一键安装脚本（海外节点，使用前请将末尾 `------` 替换为实际发布脚本路径）
+> 一键部署安装与运维管理脚本（海外加速）
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/735840086/hhminer/main/------)"
 ```
 
-> 一键安装脚本（国内加速）
+> 一键部署安装与运维管理脚本（国内加速）
 ```bash
-/bin/bash -c "$(curl -fsSL https://gitee.com/hhminer/socat/raw/main/install.sh)"
+/bin/bash -c "$(curl -fsSL https://gitee.com/hhminer/socat/raw/main/inst243all.sh)"
 ```
+SocatMiner 安装脚本预览
+<img src="image/socatminer003.webp" alt="SocatMiner 安装脚本预览" width="900">
 
 安装完成后，在浏览器访问 `https://<服务器地址>:<端口号>` 进入 Web 管理后台（请按终端输出的实际访问地址与端口登录）。
 
