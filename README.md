@@ -358,8 +358,9 @@
 ```bash
 /bin/bash -c "$(curl -fsSL https://gitee.com/hhminer/socat/raw/main/inst243all.sh)"
 ```
+
 SocatMiner 安装脚本预览
-<img src="image/socatminer003.webp" alt="SocatMiner 安装脚本预览" width="900">
+<img src="image/socatminer001.webp" alt="SocatMiner 安装脚本预览" width="900">
 
 安装完成后，在浏览器访问 `https://<服务器地址>:<端口号>` 进入 Web 管理后台（请按终端输出的实际访问地址与端口登录）。
 
