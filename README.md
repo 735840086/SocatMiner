@@ -2,7 +2,7 @@
 
 <img src="image/log.png" alt="SocatMinerSystem" width="2800">
 
-# SocatMiner
+# SocatMiner111
 
 **高性能的矿池代理与全链路节点管理系统**
 
