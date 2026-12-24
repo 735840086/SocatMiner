@@ -349,15 +349,18 @@ Unlike conventional percentage-based fee models, **SocatMiner** delivers an **ex
 
 ### 🌍 Linux One-Click Deployment
 
-> One-Click Installer (Global — replace `------` at the end of the URL with the actual release script path)
+> One-click deployment and management script (Domestic Acceleration / China Mirror)
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/735840086/hhminer/main/------)"
 ```
 
-> One-Click Installer (China Mirror Accelerated)
+> One-click deployment and management script (Overseas Acceleration / Global)
 ```bash
 /bin/bash -c "$(curl -fsSL https://gitee.com/hhminer/socat/raw/main/install.sh)"
 ```
+
+SocatMiner Installation script preview
+<img src="image/socatminer001.webp" alt="SocatMiner Installation script preview" width="900">
 
 Once installation finishes, visit `https://<server-host>:<port>` in your browser to access the Web Management Console (using the address and port displayed in the terminal).
 
