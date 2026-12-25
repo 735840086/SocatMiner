@@ -38,7 +38,7 @@
   <a href="README.en-US.md">📜 English</a>
 </p>
 
-<img src="image/log.png" alt="SocatMiner 产品预览" width="900">
+<img src="image/socatminer1.webp" alt="SocatMiner 产品预览" width="900">
 
 </div>
 
