@@ -38,6 +38,7 @@
   <strong>📜 English</strong>
 </p>
 
+## SocatMiner Dashboard Preview ##
 <img src="image/socatminer1.webp" alt="SocatMiner Dashboard Preview" width="900">
 
 </div>
