@@ -38,7 +38,7 @@
   <strong>📜 English</strong>
 </p>
 
-<img src="image/log.png" alt="SocatMiner Dashboard Preview" width="900">
+<img src="image/socatminer1.webp" alt="SocatMiner Dashboard Preview" width="900">
 
 </div>
 
