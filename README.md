@@ -38,6 +38,7 @@
   <a href="README.en-US.md">📜 English</a>
 </p>
 
+## SocatMiner 产品预览 ##
 <img src="image/socatminer1.webp" alt="SocatMiner 产品预览" width="900">
 
 </div>
